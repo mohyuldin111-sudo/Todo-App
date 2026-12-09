@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# Windows personal files
+.bash_history
+.node_repl_history
+AppData/
+Desktop/
+Documents/
+Downloads/
+Music/
+Pictures/
+Videos/
+NTUSER.DAT
+OneDrive/
+
+# VS Code settings
+.vscode/
+.vscode-shared/
+.copilot/
+
+# Unnecessary practice folders
+bukhari_dev/
+mohyuldin-dev/
+# Unnecessary practice files
+converter.css
+converter.html
+converter.js
+index.py
